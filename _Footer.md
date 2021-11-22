@@ -1,1 +1,1 @@
-this is footer
+Edited by somebody, you can use it anywhere.
